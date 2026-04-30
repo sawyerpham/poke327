@@ -1,0 +1,25 @@
+Day 1:
+- Added pp, status, sleep_turns, and xp fields to PokemonInst
+- Added pokebucks to player
+- generate_pokemon now sets PP from the moves table
+
+Day 2:
+- Added the 18-type effectiveness chart
+- Damage now uses type matchups
+- Battle messages show super effective and not very effective
+
+Day 3:
+- Fire, Electric, Poison, and Ice moves can cause status conditions
+- Status gets processed at the start of each turn
+- Status shows up on the battle screen next to the pokemon
+
+Day 4:
+- Move selection now shows current and max PP
+- Can't pick a move with 0 PP
+- Pokemon earn XP when they KO something and can level up
+- Added when leveling up pokemon get stronger
+
+Day 5:
+- Trainers drop Pokebucks when you beat them
+- Pokemart now charges money instead of restocking for free
+- Catching uses the real catch rate formula with the 3... 2... 1... pokeball shake
